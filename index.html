@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2048 Game Clone</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>2048</h1>
+      <div class="scores-container">
+        <div class="score-box">
+          <div class="score-label">Score</div>
+          <div class="score-value" id="score">0</div>
+        </div>
+        <div class="score-box">
+          <div class="score-label">Best</div>
+          <div class="score-value" id="best-score">0</div>
+        </div>
+      </div>
+    </header>
+    
+    <div class="game-header">
+      <p class="game-intro">Join the numbers and get to the <strong>2048 tile!</strong></p>
+      <button class="restart-btn" id="restart-btn">New Game</button>
+    </div>
+    
+    <div class="grid-container" id="grid-container">
+      <div class="grid-cell" data-index="0"></div>
+      <div class="grid-cell" data-index="1"></div>
+      <div class="grid-cell" data-index="2"></div>
+      <div class="grid-cell" data-index="3"></div>
+      <div class="grid-cell" data-index="4"></div>
+      <div class="grid-cell" data-index="5"></div>
+      <div class="grid-cell" data-index="6"></div>
+      <div class="grid-cell" data-index="7"></div>
+      <div class="grid-cell" data-index="8"></div>
+      <div class="grid-cell" data-index="9"></div>
+      <div class="grid-cell" data-index="10"></div>
+      <div class="grid-cell" data-index="11"></div>
+      <div class="grid-cell" data-index="12"></div>
+      <div class="grid-cell" data-index="13"></div>
+      <div class="grid-cell" data-index="14"></div>
+      <div class="grid-cell" data-index="15"></div>
+    </div>
+    
+    <div class="game-message" id="game-message">
+      <div class="message-content">
+        <p class="message-text" id="message-text"></p>
+        <button class="retry-btn" id="retry-btn">Try Again</button>
+        <button class="keep-playing-btn" id="keep-playing-btn" style="display: none;">Keep Playing</button>
+      </div>
+    </div>
+  </div>
+  
+  <script src="game.js"></script>
+  <script src="game-state.js"></script>
+  <script src="ui.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
